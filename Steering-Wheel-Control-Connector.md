@@ -6,12 +6,13 @@ This is for connecting the 370Z's Steering Wheel Controls (SWC) to an aftermarke
 
 ### Steering Wheel Control Pinout:
 <p align="center">
-  <img src="https://github.com/radensb/eZ_Navi-Delete/blob/master/img/wiring/SWC_to_eZNaviDelete.png" width="1080" alt="accessibility text">
+  <img src="https://github.com/radensb/eZ_Navi-Delete/blob/master/img/wiring/ezNaviDelete_steeringWheelConnectorJ1_pinout.png" width="1080" alt="accessibility text">
 </p>
 Only the SWC connections are routed to the eZ Navi-Delete. The other connections would be wired up to the harness that came with the head unit. For tablet based installs, this would be a custom connection or an aftermarket interface like the Brainiac.
 
 
 Below illustrates the connections from the aftermarket harness to the 4 pin connector going to the eZ Navi-Delete.
 <p align="center">
-  <img src="https://github.com/radensb/eZ_Navi-Delete/blob/master/img/wiring/ezNaviDelete_steeringWheelConnectorJ1_pinout.png" width="1080" alt="accessibility text">
+  <img src="https://github.com/radensb/eZ_Navi-Delete/blob/master/img/wiring/SWC_to_eZNaviDelete.png" width="1080" alt="accessibility text">
 </p>
+
