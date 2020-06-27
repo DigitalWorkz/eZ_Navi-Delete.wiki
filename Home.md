@@ -2,4 +2,6 @@ Welcome to the eZ_Navi-Delete wiki!
 
 Overview Cartoon:
 
-![](http://www.the370z.com/members/radensb-albums-ez-navi-delete-picture104384-ez-navi-delete-overview-cartoon.png)
+<p align="center">
+  <img src="https://github.com/radensb/eZ_Navi-Delete/blob/master/img/support/eZNaviDelete_0p7_cartoon.png" width="1080" alt="accessibility text">
+</p>
