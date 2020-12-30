@@ -52,3 +52,10 @@ Payment method? Currently planning on Paypal.
  
 
 I will follow up with availability and any questions, as well as a final price to ship the desired items.
+
+# PCB's Only
+If you would rather keep this as a true DIY project, I am considering making the bare PCB's available. Using the gerbers and parts BOM in the repo, a solder stencil component kit can be purchased for home assembly of a board. Or, anyone can simply send the current repo gerbers to a fab house of their preference and get boards made.
+
+Purchasable PCB's will likely only be available direct from a fab house in a project that I would share vs me stocking and shipping myself. This would provide a 'shopping cart' like experience to get a board and seems like the best option if the design changes and matures in any way to keep current stuff available.
+
+*** More to come *** 
