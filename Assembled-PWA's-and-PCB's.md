@@ -20,13 +20,13 @@ It excludes the following, which can be purchased separately here:
 * [M72 factory harness illumination connector (J2)](https://www.digikey.com/en/products/detail/te-connectivity-amp-connectors/1318382-2/2054729)
 
 ## Option 1 - Bluetooth (+$XX installed)
-Option 1 add-on includes the Bluetooth module and Bluetooth mode selector switch installation. This enables Bluetooth connectivity for those wishing to bypass USB OTG hardware in builds that plan to use a software app to control the system. The mode switch allows the Bluetooth module firmware to be updated via the eZ Navi-Delete USB port.
+Option 1 add-on includes the Bluetooth module and Bluetooth mode selector switch installation. This enables Bluetooth connectivity for those wishing to bypass USB OTG hardware in builds that plan to use a software app to control the system. The mode switch allows the Bluetooth module firmware to be [uploaded via the eZ Navi-Delete USB port](https://github.com/radensb/eZ_Navi-Delete/wiki/eZ-Navi-Delete-Bring-Up#updating-bluetooth-firmware).
 
 ## Option 2 - Dial Control Connector (J6) (+$XX installed)
-Option 2 add-on includes the 6-pin J6 connector installation. This enables connectivity of a base model 370Z dial control module for those wishing to have physical controls and use COTS aftermarket stereo equipment and bezels. This can also be used with tablet based installs as it will essentially make your stereo install the same as if it were a non-navi model.
+Option 2 add-on includes the 6-pin J6 connector installation. This enables connectivity of a [base model 370Z dial control module](https://github.com/radensb/eZ_Navi-Delete/wiki/Base-Model-AC-Control-Module-Wiring-Harness) for those wishing to have physical controls and use COTS aftermarket stereo equipment and bezels. This can also be used with tablet based installs as it will essentially make your stereo install the same as if it were a non-navi model.
 
 ## Option 3 - Steering Wheel Switch Control Connector (J1) (+$XX installed)
-Option 3 add-on includes the 4-pin J1 connector installation. This enables connectivity to the factory steering wheel switch network. Using a software app, the buttons can be decoded and used to control a tablet over USB or Bluetooth (if loaded).
+Option 3 add-on includes the 4-pin J1 connector installation. This enables [connectivity to the factory steering wheel switch](https://github.com/radensb/eZ_Navi-Delete/wiki/Steering-Wheel-Control-Connector) network. Using a software app, the buttons can be decoded and used to control a tablet over USB or Bluetooth (if loaded).
 
 ## Option 4 - M72 Factory Harness Illumination Connector (J2) (+$XX installed)
 Option 4 add-on includes the 16-pin J2 (M72) connector installation. This connector connects to the 370Z factory harness to interface to the illumination signals. This would be desirable if using the Dial Control module to control the system so that it would light up with the rest of the car's interior. It would typically only be excluded if using software based control or attempting to adapt the eZ Navi-Delete to another vehicle. In the case of another vehicle, the Illumination + and - signals are also available on the User I/O connector.
