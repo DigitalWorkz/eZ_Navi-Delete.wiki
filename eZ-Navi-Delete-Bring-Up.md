@@ -1,7 +1,7 @@
-# This page is for information on how to bring up a new system from programming the bootloader to updating the Bluetooth firmware.
+This page is for information on how to bring up a new system from programming the bootloader to updating the Bluetooth firmware.
 
 ## Loading the Bootloader
-The eZ Navi-Delete project leverages the STM32duino bootloader which allows program code to be uploaded via the USB interface instead of over UART1. This makes uploading and updating the project code very simple as long as the proper driver is installed. Below are the steps to setup the drivers for windows to see the USB interface as a Maple Mini COM port for programs like the Arduino IDE to program to.
+The eZ Navi-Delete project leverages the STM32duino bootloader which allows program code to be uploaded via the USB interface instead of over UART1. This makes uploading and updating the project code very simple as long as the proper driver is installed. Below are the steps to setup the drivers for windows to see the USB interface as a Maple Mini COM port for programs like the Arduino IDE to program to. Programming this bootloader is done over the ST-Link interface with ST programmer since UART1 is used for the Bluetooth interface and may be populated. 
 
 * ... UPDATE ME ...
 
@@ -10,13 +10,22 @@ One the drivers are installed, the Arduino IDE needs to be configured to compile
 
 ### Configure the Arduino IDE
 Follow the steps below to install the needed Arduino files.
+
+There are two main 'cores' that can be used to compile the firmware for the eZ Navi-Delete board. Currently, the firmware is written to support the core from Roger Clark as that core also supports a bootloader that allows programming the board over the USB interface. The other core is the STM32duino core, which is the official STM32 core from STMicroelectronics. It supports some advanced features that the eZ Navi-Delete can take advantage of, but lacks the ability to support the USB bootloader and requires connecting a ST-Link programmer to the board to program it.
+
+While the firmware continues development, it is advisable to have both cores installed in the Arduino board manager.
+
+### Installing Roger Clark Core
 * ... UPDATE ME ...
 
-### Compile and Flash the Program Code
+### Installing Official STM32duino Core
+* ... UPDATE ME ...
+
+### Compile and Flash the Program Code using Arduino IDE
 * ... UPDATE ME ...
 
 ## Updating Bluetooth Firmware
-The eZ Navi-Delete has a Bluetooth interface with a MODE setting slide switch. When the board powers up with slide switch is in the "APP" position, the eZ Navi-Delete runs the project code. When the board powers up with the slide switch in the "TEST" position, the Bluetooth enters test mode and eZ Navi-Delete runs a subroutine that allows the Bluetooth module to interface with the USB port. This allows the Firmware Update tool to diretly access the Bluetooth module and upload new firmware.
+The eZ Navi-Delete has an optional Bluetooth interface and MODE setting slide switch. When the board powers up with slide switch is in the "APP" position, the eZ Navi-Delete runs the project code. When the board powers up with the slide switch in the "TEST" position, the Bluetooth enters test mode and eZ Navi-Delete runs a subroutine that allows the Bluetooth module to interface with the USB port. This allows the Firmware Update tool to directly access the Bluetooth module and upload new MFG firmware updates.
 
 To update the firmware, follow the steps below (UPDATE WITH IMAGES):
 1. Download the [ISupdate Firmware Update Tool](https://microchipdeveloper.com/local--files/ble:rn4870-app-example-fw-upgrade/isupdate.exe)
