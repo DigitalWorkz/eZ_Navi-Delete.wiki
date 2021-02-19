@@ -7,6 +7,18 @@ eZ Navi-Delete PCB's are standard 62 mil thick and fabricated with FR-4 material
 
 All boards will be thoroughly tested and come programmed with the USB bootloader that allows programming firmware over the USB port so that no programming interfaces are needed. See the [eZ Navi-Delete bring up page](https://github.com/radensb/eZ_Navi-Delete/wiki/eZ-Navi-Delete-Bring-Up) for details.
 
+
+## How to Purchase an eZ Navi-Delete PWA
+The eZ Navi-Delete boards will be available on [Tindie](https://www.tindie.com/). I am in the process of making the product page and will activate it once the boards are tested and ready. A link to the product page will be available here soon. The board will be made available in the base configuration (no Bluetooth) and Bluetooth Configuration. Check back to this section for the active Tindie link. See the configuration details below.
+<h2>
+
+```diff
+-! DISCLAIMER: THIS IS CUSTOM HARDWARE AND SOFTWARE PROJECT. USE AT YOUR OWN RISK !-
+```
+</h2>
+  
+
+
 ## eZ Navi-Delete Base Configuration - $115
 The board is loaded with all SMD components (except select Bluetooth components) and all connectors.
 
@@ -24,9 +36,6 @@ This add-on includes the Bluetooth module and Bluetooth mode selector switch ins
 <p align="center">
   <img src="https://github.com/radensb/eZ_Navi-Delete/blob/master/img/pwa/bluetoothAddon.png" width="480" alt="accessibility text">
 </p>
-
-# How to Purchase an eZ Navi-Delete PWA
-If you would like a pre-assembled and tested eZ Navi-Delete board, send your request to email at gmail dot com.
 
 # eZ Navi-Delete PCB's Only
 If you would rather keep this as a true DIY project, I am considering making the bare PCB's available. Using the gerbers and parts BOM in the repo, a solder stencil component kit can be purchased for home assembly of a board. Or, anyone can simply send the current repo gerbers to a fab house of their preference and get PCB's made themselves.
