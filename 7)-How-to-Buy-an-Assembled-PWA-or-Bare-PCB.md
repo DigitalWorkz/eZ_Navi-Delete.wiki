@@ -11,13 +11,26 @@ All boards will be thoroughly tested and come programmed with the USB bootloader
 ## How to Purchase an eZ Navi-Delete PWA
 The eZ Navi-Delete boards will be available on [Tindie](https://www.tindie.com/). I am in the process of making the product page and will activate it once the boards are tested and ready. A link to the product page will be available here soon. The board will be made available in the base configuration (no Bluetooth) and Bluetooth Configuration for the first rev ***ONLY***. The Bluetooth modules are a bit more difficult to install and takes considerably more time than I thought when doing it as a second operation. I am also worried about yield from board to board. It seems like most people wanted that feature anyway, so this will become standard in future builds (HW 1.0b).
 
-Check back to this section for the active Tindie link. See the configuration details below and send questions to eznavidelete[at]gmail[dot]com.
-<h2>
+### Current Hardware Availability Status
+Many have been asking and and I appreciate your patience as I work this activity in my limited free time. I have received 10 sets of v1.0a boards, of which 9 will be available (the 10th one is my _Lab Queen_!). I have run testing on the Lab Queen and worked out the tools needed to comprehensively test the remaining boards.
+
+**History:**
+* 3/??/21: Complete testing of remaining 9 boards and launch v1.0a Tindie page
+* 2/19/21: Completed development of board test FW and started testing with v1.0a HW
+* 2/3/21:  Started development of board test FW
+* 1/29/21: Developed test procedure and checkout sheet documentation 
+* 1/25/21: Manual testing of Lab Queen (including programming SMT32 and updating BT module FW)
+* 1/15/21: Received v1.0a hardware   
+
+Check back to this section for the active Tindie link. See the configuration details below and send questions to:
+eznavidelete[at]gmail[dot]com.
+
+<h3>
 
 ```diff
 -! DISCLAIMER: THIS IS CUSTOM HARDWARE AND SOFTWARE PROJECT. USE AT YOUR OWN RISK !-
 ```
-</h2>
+</h3>
   
 # HW 1.0a (first 10 boards produced)
 
