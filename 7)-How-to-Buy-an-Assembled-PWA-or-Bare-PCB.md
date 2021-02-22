@@ -43,6 +43,10 @@ This add-on includes the Bluetooth module and Bluetooth mode selector switch ins
 ## eZ Navi-Delete W/ Bluetooth - $140
 This version of the board is loaded with all SMD components and all connectors. This also includes the Bluetooth module and Bluetooth mode selector switch as standard equipment. As stated above, the added time to install these components myself was considerable, and everyone that contacted me with interest wanted the option, so I am making it standard going forward.
 
+<p align="center">
+  <img src="https://github.com/radensb/eZ_Navi-Delete/blob/master/img/pwa/hw1p0b_PWA.png" width="480" alt="accessibility text">
+</p>
+
 # eZ Navi-Delete PCB's Only
 If you would rather keep this as a true DIY project, the bare PCB's are available. Using the gerbers and parts BOM in the repo, a solder stencil component kit can be purchased for home assembly of a board. Or, anyone can simply send the current repo gerbers to a fab house of their preference and get PCB's made themselves.
 
