@@ -9,13 +9,14 @@ All boards will be thoroughly tested and come programmed with the USB bootloader
 
 
 ## How to Purchase an eZ Navi-Delete PWA
-The eZ Navi-Delete boards will be available on [Tindie](https://www.tindie.com/). I am in the process of making the product page and will activate it once the boards are tested and ready. A link to the product page will be available here soon. The board will be made available in the base configuration (no Bluetooth) and Bluetooth Configuration for the first rev ***ONLY***. The Bluetooth modules are a bit more difficult to install and takes considerably more time than I thought when doing it as a second operation. I am also worried about yield from board to board. It seems like most people wanted that feature anyway, so this will become standard in future builds (HW 1.0b).
+[The eZ Navi-Delete boards are available on Tindie](https://www.tindie.com/products/radensb33/ez-navi-delete/). The boards are available in the base configuration (no Bluetooth) and Bluetooth Configuration for this first rev (v1.0a) ***ONLY***. The Bluetooth modules are a bit more difficult to install and takes considerably more time than I thought when doing it as a second operation. I am also worried about yield from board to board. It seems like most people wanted that feature anyway, so this will become standard in future builds (HW 1.0b).
 
 ### Current Hardware Availability Status
-Many have been asking and and I appreciate your patience as I work this activity in my limited free time. I have received 10 sets of v1.0a boards, of which 9 will be available (the 10th one is my _Lab Queen_!). I have run testing on the Lab Queen and worked out the tools needed to comprehensively test the remaining boards.
+Many have been asking and and I appreciate your patience as I work this activity in my limited free time. I will try to make these boards available as long as there is interest. Unfortunately, with the microchip shortage issues, availability at my target pricing may not be feasible. I will be working with my assembler to try to maintain the price points. 
 
 **History:**
-* 3/??/21: Complete testing of remaining 9 boards and launch v1.0a Tindie page
+* 4/18/21: Activated Tindie store (finally).
+* 3/30/21: Complete testing of remaining 9 boards and launch v1.0a Tindie page
 * 2/19/21: Completed development of board test FW and started testing with v1.0a HW
 * 2/3/21:  Started development of board test FW
 * 1/29/21: Developed test procedure and checkout sheet documentation 
@@ -63,4 +64,4 @@ This version of the board is loaded with all SMD components and all connectors. 
 # eZ Navi-Delete PCB's Only
 If you would rather keep this as a true DIY project, the bare PCB's are available. Using the gerbers and parts BOM in the repo, a solder stencil component kit can be purchased for home assembly of a board. Or, anyone can simply send the current repo gerbers to a fab house of their preference and get PCB's made themselves.
 
-Purchasable PCB's are available direct from a [OSH Park](https://oshpark.com/shared_projects/hYJVzbc7). This provides a 'shopping cart' like experience to get a board and seems like the best option if the design changes and matures in any way to keep current stuff available.
+[Purchasable PCB's are available direct from a OSH Park](https://oshpark.com/shared_projects/hYJVzbc7). This provides a 'shopping cart' like experience to get a board and seems like the best option if the design changes and matures in any way to keep current stuff available.
