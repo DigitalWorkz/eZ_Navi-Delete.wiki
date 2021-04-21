@@ -15,6 +15,7 @@ All boards will be thoroughly tested and come programmed with the USB bootloader
 Many have been asking and and I appreciate your patience as I work this activity in my limited free time. I will try to make these boards available as long as there is interest. Unfortunately, with the microchip shortage issues, availability at my target pricing may not be feasible. I will be working with my assembler to try to maintain the price points. 
 
 **History:**
+* 4/21/21: Still waiting for Tindie to approve the listing... 
 * 4/18/21: Activated Tindie store (finally).
 * 3/30/21: Complete testing of remaining 9 boards and launch v1.0a Tindie page
 * 2/19/21: Completed development of board test FW and started testing with v1.0a HW
