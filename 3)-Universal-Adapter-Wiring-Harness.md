@@ -1,4 +1,4 @@
-The eZ Navi-Delete was designed for a 2009 370Z. The main interface connector was changed to a generic, universal pinout connector so that a simple wiring harness adapter could allow it to be used in any year 370Z.
+The eZ Navi-Delete was designed for a 2009 370Z. The main interface connector was changed to a generic, universal pinout connector so that a simple wiring harness adapter could allow it to be used in any year 370Z. **Note** that the **lengths of these harnesses are not defined** because the lengths can vary depending on where you want to install the board. I have found the most convenient place is immediately above or below the white AC AMP box under the factory head unit. For this location, a length of 8 inches works well. Its a good idea to plan out the placement of everything first, then make the harnesses to length based on the placement.  
 
 ## 2009 Universal Wiring Harness Adapter
 The 2009 harness adapter is illustrated below.
