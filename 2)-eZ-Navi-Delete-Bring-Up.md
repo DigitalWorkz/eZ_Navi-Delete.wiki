@@ -77,12 +77,13 @@ Once the ZIP files are download, install them in the Arduino IDE:
 ## Compiling the project
 Now that the Arduino IDE is setup with the needed libraries installed, the eZ Navi-Delete repo can be downloaded and build. To do this
 1. Download the eZ Navi-Delete repo as a ZIP (just like the libraries) and extract it
-    * A location like Documents\Arduino is a good location
+    * A location like Documents\Arduino is prefered
 2. Navigate to src\eZ_Navi-Delete and double click on eZ_Navi-Delete.ino
     * This will load the Arduino IDE with the eZ Navi-Delete project
 <p align="center">
   <img src="https://github.com/radensb/eZ_Navi-Delete/blob/master/img/support/bringup/launch_ino.png" width="1080" alt="accessibility text">
 </p>
+
 3. Click the Verify Check button and confirm that it builds. Ensure the same settings used in the test build are selected
     * A successful build will look like the test build with the summary of resources used
 <p align="center">
@@ -94,7 +95,7 @@ Now that the Arduino IDE is setup with the needed libraries installed, the eZ Na
 After a successful build, the programming can be flashed to the eZ Navi-Delete board over the USB port thanks to the Maple Bootloader.
 
 1. Power up the ez Navi-Delete board by applying 12V to the appropriate universal connector pins
-2. Plug a USB Mini connector into the eZ Navi-Delete USB port and connect it to the PC
+2. Plug a USB cable with a mini style connector into the eZ Navi-Delete USB port and connect it to the PC
     * Windows will make a "USB connected" chime, followed by a "USB Disconnected" chime. This is normal and is due to the DFU.
 3. In the Tools menu, select the COM port that is labeled (Maple Mini)
 4. Click the Upload button and wait 5 seconds after it says Upload Complete before powering down the board and removing USB
