@@ -1,5 +1,10 @@
 This page is for information on how to bring up a new system from programming the bootloader to updating the Bluetooth firmware.
 
+**PLEASE READ THIS!** It explains how to program the eZ Navi-Delete board with the project firmware and applies to both DIY assembled boards and purchased boards.
+
+The eZ Navi-Delete is intended to be programmed over USB after installation so that it can receive power (using a laptop). If you would like to power the board to program it externally, there are several ways to do so and are covered in the last section of this page. It is highly recommended to go through the next sections and ensure that you setup the Arduino IDE and test that it all works properly. No hardware is needed until you are ready to actually program the board.
+
+
 # Loading the Bootloader
 The eZ Navi-Delete project leverages the STM32duino bootloader which allows program code to be uploaded via the USB interface instead of over UART1. This makes uploading and updating the project code very simple as long as the proper driver is installed. Below are the steps to setup the drivers for windows to see the USB interface as a Maple Mini COM port for programs like the Arduino IDE to program to. Programming this bootloader is done over the ST-Link interface with ST programmer since UART1 is used for the Bluetooth interface and may be populated. 
 
@@ -130,3 +135,26 @@ Once the board is powered up again, it will run the project code and the Bluetoo
 6. Disconnect the COM port
 7. Power off the eZ Navi-Delete board
 8. Slide SW back to the "APP" position
+
+# Powering up the eZ Navi-Delete
+There are three ways to power up the eZ Navi-Delete board. **The recommended way is to apply 12V power to the ACC pin of the Universal Adapter Connector** as this is how the board normally gets powered. Alternatively, 12V can be applied to the ACC on the User I/O connector as they share the same power connections. Lastly, the board can be powered from 3.3V directly on the ST-Link header.
+
+## Using the 20-pin Universal Adapter Connector ***RECOMMENDED**
+This is the 20-pin connector that the [Universal Adapter Harness](https://github.com/radensb/eZ_Navi-Delete/wiki/3%29-Universal-Adapter-Wiring-Harness) plugs into. Applying 12V to ACC and GND will power up the board. It is recommended to buy an additional 20-pin MATE-N-LOK connector and additional socket contacts to make a simple power connector for this interface. See example below:
+<p align="center">
+  <img src="https://github.com/radensb/eZ_Navi-Delete/blob/master/img/support/bringup/power_universal.png" width="1080" alt="accessibility text">
+</p>
+
+
+## Using the 16-pin User I/O Connector
+The ACC and GND connections on the User I/O is the same as the Universal Adapter Connector. A simple power connector can be made for this interface just like the 20-pin Universal Adapter connector. See example below.
+<p align="center">
+  <img src="https://github.com/radensb/eZ_Navi-Delete/blob/master/img/support/bringup/power_user.png" width="1080" alt="accessibility text">
+</p>
+
+
+## Using the ST-Link Header
+**This is the most risky approach and not recommended** unless you intend to power the board for programming using a custom header and know exactly what you are doing. **This allows the 3.3V net to be powered directly and does not have any reverse voltage or over voltage protection. Damage of the board and its components will occur if power is not provided correctly.**
+<p align="center">
+  <img src="https://github.com/radensb/eZ_Navi-Delete/blob/master/img/support/bringup/power_stlink.png" width="1080" alt="accessibility text">
+</p>
