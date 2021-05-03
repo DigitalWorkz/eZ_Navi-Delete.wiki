@@ -41,17 +41,15 @@ Installing support for non-Arduino devices is quite simple. Simply:
 </p>
 
 ## Installing the Maple Drivers
-The Maple drivers allow the PC to access the DFU mode of the STM32 over USB so that the Arduino IDE can program it just like any other Arduino based device over the USB port. To install the drivers, we just need to download the Github Repo that has them and run some BAT files.
-1. Download the following GitHub repo as a ZIP:
-   * https://github.com/rogerclarkmelbourne/Arduino_STM32
-     
-<p align="center">
-  <img src="https://github.com/radensb/eZ_Navi-Delete/blob/master/img/support/bringup/dl_drivers.png" width="720" alt="accessibility text">
-</p>
+The Maple drivers allow the PC to access the DFU mode of the STM32 over USB so that the Arduino IDE can program it just like any other Arduino based device over the USB port.
+1. Download the eZ Navi-Delete GitHub repo. 
+    * https://github.com/radensb/eZ_Navi-Delete/archive/refs/heads/master.zip
 
-2. Extract the ZIP and navigate to "\Arduino_STM32-master\drivers\win" and run:
+To install the drivers, we just need to run a few BAT files from the drivers directory in the eZ Navi-Delete repo.
+
+2. Extract the eZ Navi-Delete repo ZIP from above and navigate to the drivers directory. Double click to run the following files:
     * install_drivers.bat (this may take a few minutes)
-    * install_STM32_COM_drivers.bat
+    * install_STM_COM_drivers.bat (this may take a few minutes)
 
 <p align="center">
   <img src="https://github.com/radensb/eZ_Navi-Delete/blob/master/img/support/bringup/installing_drivers.png" width="1080" alt="accessibility text">
@@ -59,31 +57,11 @@ The Maple drivers allow the PC to access the DFU mode of the STM32 over USB so t
 
 
 # Building the eZ Navi-Delete Codebase
-Now that the Arduino IDE can compile for STM32F103 device and program code over the USB port, it time to get setup to compile the project.
-
-## Installing the Prerequisite eZ Navi-Delete Libraries
-The libraries needed will eventually depend on what version of the code is desired. Install the libraries that are needed based on the desired functionality. Start by downloading the needed repos as ZIP files (same as done for the drivers).
-
-* Base Model Z AC Dial Control Module: (current implementation)
-  * [MCP2515 CAN Controller](https://github.com/autowp/arduino-mcp2515)
-  * [Everytime](https://www.arduinolibraries.info/libraries/everytime)
-
-* App Control via Bluetooth:
-  * Future work.
-
-Once the ZIP files are download, install them in the Arduino IDE:
-1. Select Sketch->Add .ZIP Library
-2. Select the ZIP file that was downloaded and click Open
-<p align="center">
-  <img src="https://github.com/radensb/eZ_Navi-Delete/blob/master/img/support/bringup/install_lib.png" width="1080" alt="accessibility text">
-</p>
-3. Repeat for other library ZIP files
+Now that the Arduino IDE can compile for STM32F103 device and program code over the USB port with the the installed drivers, its time to compile the eZ Navi-Delete project. The needed libraries are already included in the eZ Navi-Delete repo.
 
 ## Compiling the project
-Now that the Arduino IDE is setup with the needed libraries installed, the eZ Navi-Delete repo can be downloaded and build. To do this
-1. Download the eZ Navi-Delete repo as a ZIP (just like the libraries) and extract it
-    * A location like Documents\Arduino is prefered
-2. Navigate to src\eZ_Navi-Delete and double click on eZ_Navi-Delete.ino
+With the Arduino IDE setup and the eZ Navi-Delete repo downloaded and extracted:
+1. Navigate to src\eZ_Navi-Delete and double click on eZ_Navi-Delete.ino
     * This will load the Arduino IDE with the eZ Navi-Delete project
 <p align="center">
   <img src="https://github.com/radensb/eZ_Navi-Delete/blob/master/img/support/bringup/launch_ino.png" width="1080" alt="accessibility text">
@@ -97,13 +75,13 @@ Now that the Arduino IDE is setup with the needed libraries installed, the eZ Na
 
 
 # Flashing the eZ Navi-Delete Board
-After a successful build, the programming can be flashed to the eZ Navi-Delete board over the USB port thanks to the Maple Bootloader.
+After a successful build, the programming can be flashed to the eZ Navi-Delete board over the USB port thanks to the Maple Bootloader. The intention is that the board will be powered from the car when programmed, however, a [simple two wire connector](https://github.com/radensb/eZ_Navi-Delete/wiki/2%29-eZ-Navi-Delete-Bring-Up/_edit#powering-up-the-ez-navi-delete) can be made and attached to a [12V wall wart adapter](https://www.amazon.com/gp/product/B077PW5JC3/) to power the board externally for programming if desired. 
 
-1. Power up the ez Navi-Delete board by applying 12V to the appropriate universal connector pins
-2. Plug a USB cable with a mini style connector into the eZ Navi-Delete USB port and connect it to the PC
+1. Power up the eZ Navi-Delete board by applying 12V to the appropriate universal connector pins.
+2. Plug a USB cable with a mini style connector into the eZ Navi-Delete USB port and connect it to the PC.
     * Windows will make a "USB connected" chime, followed by a "USB Disconnected" chime. This is normal and is due to the DFU.
 3. In the Tools menu, select the COM port that is labeled (Maple Mini)
-4. Click the Upload button and wait 5 seconds after it says Upload Complete before powering down the board and removing USB
+4. Click the Upload button and wait 5 seconds after it says Upload Complete before powering down the board and removing USB.
 <p align="center">
   <img src="https://github.com/radensb/eZ_Navi-Delete/blob/master/img/support/bringup/ez_flash_complete.png" width="1080" alt="accessibility text">
 </p>
