@@ -12,7 +12,7 @@ The eZ Navi-Delete project leverages the STM32duino bootloader which allows prog
 
 
 # Arduino IDE Build Environment
-For simplicity, this project used the Arduino build environment to compile and flash the STM32 32-bit MCU that the eZ Navi-Delete hardware uses. There are only a few things that need to be done in order to set this up, including installing the proper compilation tools and drivers. The [Arduino IDE can be downloaded](https://www.arduino.cc/en/software) from the official site.
+For simplicity, this project used the Arduino build environment to compile and flash the STM32 32-bit MCU that the eZ Navi-Delete hardware uses. There are only a few things that need to be done in order to set this up, including installing the proper compilation tools and drivers. [A video tutorial that walks through all the steps needed to build and program the project code are available here.](https://youtu.be/9-2JsU4G_ls) The [Arduino IDE can be downloaded](https://www.arduino.cc/en/software) from the official site.
 
 ## Installing the STM32 CORE
 There are two STM32 COREs that work with the Arduino environment. This procedure will cover how to install the core that the project is currently using (from Roger Clark), since it is compatible with the Maple Bootloader that allows programming the STM32 over the USB port.
