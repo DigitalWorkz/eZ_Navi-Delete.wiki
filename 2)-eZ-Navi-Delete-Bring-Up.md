@@ -43,7 +43,7 @@ Installing support for non-Arduino devices is quite simple. Simply:
 ## Installing the Maple Drivers
 The Maple drivers allow the PC to access the DFU mode of the STM32 over USB so that the Arduino IDE can program it just like any other Arduino based device over the USB port.
 1. Download the eZ Navi-Delete GitHub repo. 
-    * https://github.com/radensb/eZ_Navi-Delete/archive/refs/heads/master.zip
+    * https://github.com/radensb/eZ_Navi-Delete/archive/master.zip
 
 To install the drivers, we just need to run a few BAT files from the drivers directory in the eZ Navi-Delete repo.
 
