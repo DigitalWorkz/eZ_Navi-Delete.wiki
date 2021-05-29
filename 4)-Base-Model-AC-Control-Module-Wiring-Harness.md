@@ -16,7 +16,7 @@ The non-Navi AC Control module has a 6-wire interface to the eZ Navi-Delete boar
 * [TE Connectivity MATE-N-LOK 6-pin Connector Housing (794617-6)](https://www.digikey.com/en/products/detail/te-connectivity-amp-connectors/794617-6/685018)
 * [TE Connectivity MATE-N-LOK Socket Contact x6 (794606-1)](https://www.digikey.com/en/products/detail/te-connectivity-amp-connectors/794606-1/685028) - Its always good to buy spares of these!
 * [TE Connectivity TH 025 10-pin Connector Housing (936163-2)](https://www.mouser.com/ProductDetail/571-936163-2)
-* [TE Connectivity TH 025 Socket Contact x6 (1924955-4)](https://www.mouser.com/ProductDetail/571-1924955-4) - This needs confirmation!
+* [TE Connectivity TH 025 Socket Contact x6 (1123343-1)](https://www.digikey.com/en/products/detail/te-connectivity-amp-connectors/1123343-1/1287953) - Its always good to buy spares of these!
 
 
 
