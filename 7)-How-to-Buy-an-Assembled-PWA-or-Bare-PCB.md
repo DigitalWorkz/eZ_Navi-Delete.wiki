@@ -15,6 +15,7 @@ All boards will be thoroughly tested and come programmed with the USB bootloader
 Many have been asking and and I appreciate your patience as I work this activity in my limited free time. I will try to make these boards available as long as there is interest. Unfortunately, with the microchip shortage issues, availability at my target pricing may not be feasible. I will be working with my assembler to try to maintain the price points. 
 
 **History:**
+* 5/10/21: Started revisions for v2.0a (TE Connectivity to Molex connectors) 
 * 4/22/21: Tindie approved!
 * 4/21/21: Still waiting for Tindie to approve the listing... 
 * 4/18/21: Activated Tindie store (finally).
