@@ -67,7 +67,7 @@ This version just had come cosmetic updates to the silkscreen to correct come ty
 </p>
 
 # HW 2.0a (Future Production)
-This version replaced the original TE Connectivity connector system with the Molex Micro-Fit 3.0 connector system, which premade pigtails can be purchased. 
+This version replaced the original TE Connectivity connector system with the Molex Micro-Fit 3.0 connector system, which premade pigtails can be purchased. Also, additional ESD protection was added to the USB, I2C, and steering wheel control ports.
 
 <p align="center">
   <img src="https://github.com/radensb/eZ_Navi-Delete/blob/master/img/pwa/hw2p0a_PWA.png" width="480" alt="accessibility text">
