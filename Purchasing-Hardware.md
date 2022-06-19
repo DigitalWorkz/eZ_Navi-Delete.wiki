@@ -40,7 +40,7 @@ eznavidelete[at]gmail[dot]com.
   
 # HW 1.0a (first 10 boards produced)
 
-## eZ Navi-Delete Base Configuration - $115
+## eZ Navi-Delete Base Configuration
 The board is loaded with all SMD components (except select Bluetooth components) and all connectors.
 
 <p align="center">
@@ -58,15 +58,29 @@ This add-on includes the Bluetooth module and Bluetooth mode selector switch ins
   <img src="https://github.com/radensb/eZ_Navi-Delete/blob/master/img/pwa/bluetoothAddon.png" width="480" alt="accessibility text">
 </p>
 
-# HW 1.0b (future production)
-## eZ Navi-Delete W/ Bluetooth - $140
-This version of the board is loaded with all SMD components and all connectors. This also includes the Bluetooth module and Bluetooth mode selector switch as standard equipment. As stated above, the added time to install these components myself was considerable, and everyone that contacted me with interest wanted the option, so I am making it standard going forward.
+# HW 1.0b (Repo Version Only)
+## eZ Navi-Delete W/ Bluetooth
+This version just had come cosmetic updates to the silkscreen to correct come typos. It was intended to be produced, but desired changes were made that became v2.0a.
 
 <p align="center">
   <img src="https://github.com/radensb/eZ_Navi-Delete/blob/master/img/pwa/hw1p0b_PWA.png" width="480" alt="accessibility text">
 </p>
 
+# HW 2.0a (Future Production)
+This version replaced the original TE Connectivity connector system with the Molex Micro-Fit 3.0 connector system, which premade pigtails can be purchased. 
+
+<p align="center">
+  <img src="https://github.com/radensb/eZ_Navi-Delete/blob/master/img/pwa/hw2p0a_PWA.png" width="480" alt="accessibility text">
+</p>
+
+
 # eZ Navi-Delete PCB's Only
 If you would rather keep this as a true DIY project, the bare PCB's are available. Using the gerbers and parts BOM in the repo, a solder stencil component kit can be purchased for home assembly of a board. Or, anyone can simply send the current repo gerbers to a fab house of their preference and get PCB's made themselves.
 
-[Purchasable PCB's are available direct from a OSH Park](https://oshpark.com/shared_projects/hYJVzbc7). This provides a 'shopping cart' like experience to get a board and seems like the best option if the design changes and matures in any way to keep current stuff available.
+Purchasable PCB's are available direct from a OSH Park. Below are links to purchasable board fabs:
+
+* [eZ Navi-Delete](https://oshpark.com/shared_projects/hYJVzbc7)
+* 2009 Harness Adapter for HW 2.0a (Coming Soon)
+* 2010+ Harness Adapter for HW 2.0a (Coming Soon)
+
+This provides a 'shopping cart' like experience to get a board and seems like the best option if the design changes and matures in any way to keep current stuff available.
