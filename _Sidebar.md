@@ -13,4 +13,4 @@
     - [AC Control Module Wiring Harness](https://github.com/radensb/eZ_Navi-Delete/wiki/v2.0x-Base-Model-AC-Control-Module-Wiring-Harness)
     - [Steering Wheel Control](https://github.com/radensb/eZ_Navi-Delete/wiki/v2.0x-Steering-Wheel-Control-Connector)
     - [User I/O](https://github.com/radensb/eZ_Navi-Delete/wiki/v2.0x-User-I-O-Connector)
-5. [Purchasing Hardware](https://github.com/radensb/eZ_Navi-Delete/wiki/How-to-Buy-an-Assembled-PWA-or-Bare-PCB)
+5. [Purchasing Hardware](https://github.com/radensb/eZ_Navi-Delete/wiki/Purchasing-Hardware)
