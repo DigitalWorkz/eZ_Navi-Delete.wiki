@@ -15,6 +15,7 @@ All boards will be thoroughly tested and come programmed with the USB bootloader
 Many have been asking and and I appreciate your patience as I work this activity in my limited free time. I will try to make these boards available as long as there is interest. Unfortunately, with the microchip shortage issues, availability at my target pricing may not be feasible. I will be working with my assembler to try to maintain the price points. 
 
 **History:**
+* 2/18/23: Production has started on v2.0a boards! (finally)
 * 9/13/21: Manufacture of 2.0a is still delayed due to component availability. 
 * 8/08/21: Revision v2.0a completed and design files sent for quote.
 * 5/10/21: Started revisions for v2.0a (TE Connectivity to Molex connectors) 
@@ -23,7 +24,7 @@ Many have been asking and and I appreciate your patience as I work this activity
 * 4/18/21: Activated Tindie store (finally).
 * 3/30/21: Complete testing of remaining 9 boards and launch v1.0a Tindie page
 * 2/19/21: Completed development of board test FW and started testing with v1.0a HW
-* 2/03/21:  Started development of board test FW
+* 2/03/21: Started development of board test FW
 * 1/29/21: Developed test procedure and checkout sheet documentation 
 * 1/25/21: Manual testing of Lab Queen (including programming SMT32 and updating BT module FW)
 * 1/15/21: Received v1.0a hardware   
