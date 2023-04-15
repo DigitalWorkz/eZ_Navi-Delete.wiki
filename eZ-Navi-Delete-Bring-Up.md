@@ -24,26 +24,26 @@ Installing support for non-Arduino devices is quite simple. Simply:
     `http://dan.drown.org/stm32duino/package_STM32duino_index.json`
 
 <p align="center">
-  <img src="https://github.com/radensb/eZ_Navi-Delete/blob/master/img/support/bringup/adding_STM32_core_url.png" width="720" alt="accessibility text">
+  <img src="https://github.com/DigitalWorkz/eZ_Navi-Delete/blob/master/img/support/bringup/adding_STM32_core_url.png" width="720" alt="accessibility text">
 </p>
 
 3. Click on Tools->Board:->Boards Manager and scroll down to find "STM32F1xx/GD32F1xx boards and click the Install box.
 <p align="center">
-  <img src="https://github.com/radensb/eZ_Navi-Delete/blob/master/img/support/bringup/install_STM32_core.png" width="1080" alt="accessibility text">
+  <img src="https://github.com/DigitalWorkz/eZ_Navi-Delete/blob/master/img/support/bringup/install_STM32_core.png" width="1080" alt="accessibility text">
 </p>
 4. Once installed, confirm that the STM32 Boards (Arduino_STM32) option is available. The eZ Navi-Delete uses the STM32F103C series device.
 <p align="center">
-  <img src="https://github.com/radensb/eZ_Navi-Delete/blob/master/img/support/bringup/confirm_STM32_avail.png" width="1080" alt="accessibility text">
+  <img src="https://github.com/DigitalWorkz/eZ_Navi-Delete/blob/master/img/support/bringup/confirm_STM32_avail.png" width="1080" alt="accessibility text">
 </p>
 5. Select the following settings in the Tools menu and build a test program to confirm that the environment can compile it.
 <p align="center">
-  <img src="https://github.com/radensb/eZ_Navi-Delete/blob/master/img/support/bringup/set_settings_test.png" width="1080" alt="accessibility text">
+  <img src="https://github.com/DigitalWorkz/eZ_Navi-Delete/blob/master/img/support/bringup/set_settings_test.png" width="1080" alt="accessibility text">
 </p>
 
 ## Installing the Maple Drivers
 The Maple drivers allow the PC to access the DFU mode of the STM32 over USB so that the Arduino IDE can program it just like any other Arduino based device over the USB port.
 1. Download the eZ Navi-Delete GitHub repo. 
-    * https://github.com/radensb/eZ_Navi-Delete/archive/master.zip
+    * https://github.com/DigitalWorkz/eZ_Navi-Delete/archive/master.zip
 
 To install the drivers, we just need to run a few BAT files from the drivers directory in the eZ Navi-Delete repo.
 
@@ -52,7 +52,7 @@ To install the drivers, we just need to run a few BAT files from the drivers dir
     * install_STM_COM_drivers.bat (this may take a few minutes)
 
 <p align="center">
-  <img src="https://github.com/radensb/eZ_Navi-Delete/blob/master/img/support/bringup/installing_drivers.png" width="1080" alt="accessibility text">
+  <img src="https://github.com/DigitalWorkz/eZ_Navi-Delete/blob/master/img/support/bringup/installing_drivers.png" width="1080" alt="accessibility text">
 </p>
 
 
@@ -64,18 +64,18 @@ With the Arduino IDE setup and the eZ Navi-Delete repo downloaded and extracted:
 1. Navigate to src\eZ_Navi-Delete and double click on eZ_Navi-Delete.ino
     * This will load the Arduino IDE with the eZ Navi-Delete project
 <p align="center">
-  <img src="https://github.com/radensb/eZ_Navi-Delete/blob/master/img/support/bringup/launch_ino.png" width="1080" alt="accessibility text">
+  <img src="https://github.com/DigitalWorkz/eZ_Navi-Delete/blob/master/img/support/bringup/launch_ino.png" width="1080" alt="accessibility text">
 </p>
 
 3. Click the Verify Check button and confirm that it builds. Ensure the same settings used in the test build are selected
     * A successful build will look like the test build with the summary of resources used
 <p align="center">
-  <img src="https://github.com/radensb/eZ_Navi-Delete/blob/master/img/support/bringup/ez_build_complete.png" width="1080" alt="accessibility text">
+  <img src="https://github.com/DigitalWorkz/eZ_Navi-Delete/blob/master/img/support/bringup/ez_build_complete.png" width="1080" alt="accessibility text">
 </p>
 
 
 # Flashing the eZ Navi-Delete Board
-After a successful build, the programming can be flashed to the eZ Navi-Delete board over the USB port thanks to the Maple Bootloader. The intention is that the board will be powered from the car when programmed, however, a [simple two wire connector](https://github.com/radensb/eZ_Navi-Delete/wiki/2%29-eZ-Navi-Delete-Bring-Up/_edit#powering-up-the-ez-navi-delete) can be made and attached to a [12V wall wart adapter](https://www.amazon.com/gp/product/B077PW5JC3/) to power the board externally for programming if desired. 
+After a successful build, the programming can be flashed to the eZ Navi-Delete board over the USB port thanks to the Maple Bootloader. The intention is that the board will be powered from the car when programmed, however, a [simple two wire connector](https://github.com/DigitalWorkz/eZ_Navi-Delete/wiki/2%29-eZ-Navi-Delete-Bring-Up/_edit#powering-up-the-ez-navi-delete) can be made and attached to a [12V wall wart adapter](https://www.amazon.com/gp/product/B077PW5JC3/) to power the board externally for programming if desired. 
 
 1. Power up the eZ Navi-Delete board by applying 12V to the appropriate universal connector pins.
 2. Plug a USB cable with a mini style connector into the eZ Navi-Delete USB port and connect it to the PC.
@@ -83,7 +83,7 @@ After a successful build, the programming can be flashed to the eZ Navi-Delete b
 3. In the Tools menu, select the COM port that is labeled (Maple Mini)
 4. Click the Upload button and wait 5 seconds after it says Upload Complete before powering down the board and removing USB.
 <p align="center">
-  <img src="https://github.com/radensb/eZ_Navi-Delete/blob/master/img/support/bringup/ez_flash_complete.png" width="1080" alt="accessibility text">
+  <img src="https://github.com/DigitalWorkz/eZ_Navi-Delete/blob/master/img/support/bringup/ez_flash_complete.png" width="1080" alt="accessibility text">
 </p>
 
 At this point, the board is programmed!
@@ -118,21 +118,21 @@ Once the board is powered up again, it will run the project code and the Bluetoo
 There are three ways to power up the eZ Navi-Delete board. **The recommended way is to apply 12V power to the ACC pin of the Universal Adapter Connector** as this is how the board normally gets powered. Alternatively, 12V can be applied to the ACC on the User I/O connector as they share the same power connections. Lastly, the board can be powered from 3.3V directly on the ST-Link header.
 
 ## Using the 20-pin Universal Adapter Connector ***RECOMMENDED**
-This is the 20-pin connector that the [Universal Adapter Harness](https://github.com/radensb/eZ_Navi-Delete/wiki/3%29-Universal-Adapter-Wiring-Harness) plugs into. Applying 12V to ACC and GND will power up the board. It is recommended to buy an additional 20-pin MATE-N-LOK connector and additional socket contacts to make a simple power connector for this interface. See example below:
+This is the 20-pin connector that the [Universal Adapter Harness](https://github.com/DigitalWorkz/eZ_Navi-Delete/wiki/3%29-Universal-Adapter-Wiring-Harness) plugs into. Applying 12V to ACC and GND will power up the board. It is recommended to buy an additional 20-pin MATE-N-LOK connector and additional socket contacts to make a simple power connector for this interface. See example below:
 <p align="center">
-  <img src="https://github.com/radensb/eZ_Navi-Delete/blob/master/img/support/bringup/power_universal.png" width="1080" alt="accessibility text">
+  <img src="https://github.com/DigitalWorkz/eZ_Navi-Delete/blob/master/img/support/bringup/power_universal.png" width="1080" alt="accessibility text">
 </p>
 
 
 ## Using the 16-pin User I/O Connector
 The ACC and GND connections on the User I/O is the same as the Universal Adapter Connector. A simple power connector can be made for this interface just like the 20-pin Universal Adapter connector. See example below.
 <p align="center">
-  <img src="https://github.com/radensb/eZ_Navi-Delete/blob/master/img/support/bringup/power_user.png" width="1080" alt="accessibility text">
+  <img src="https://github.com/DigitalWorkz/eZ_Navi-Delete/blob/master/img/support/bringup/power_user.png" width="1080" alt="accessibility text">
 </p>
 
 
 ## Using the ST-Link Header
 **This is the most risky approach and not recommended** unless you intend to power the board for programming using a custom header and know exactly what you are doing. **This allows the 3.3V net to be powered directly and does not have any reverse voltage or over voltage protection. Damage of the board and its components will occur if power is not provided correctly.**
 <p align="center">
-  <img src="https://github.com/radensb/eZ_Navi-Delete/blob/master/img/support/bringup/power_stlink.png" width="1080" alt="accessibility text">
+  <img src="https://github.com/DigitalWorkz/eZ_Navi-Delete/blob/master/img/support/bringup/power_stlink.png" width="1080" alt="accessibility text">
 </p>
