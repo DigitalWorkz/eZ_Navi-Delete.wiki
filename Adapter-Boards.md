@@ -23,7 +23,7 @@ The 2009 harness adapter board is illustrated below.
 </p>
 
 **Board Parts:**
-* [2009 eZ Navi-Delete Adapter PCB](https://www.oshpark.com) (COMING SOON)
+* [2009 eZ Navi-Delete Adapter PCB](https://oshpark.com/shared_projects/GAnk986a)
 * [TE Connectivity 1318384-2](https://www.digikey.com/en/products/detail/te-connectivity-amp-connectors/1318384-2/2273492) (Qty 1)
 * [Molex 0430451221](https://www.digikey.com/en/products/detail/molex/0430451221/1635028) (Qty 1)
    * [0430451201 (alternate with plastic snap clips)](https://www.digikey.com/en/products/detail/molex/0430451201/3044581)
@@ -51,7 +51,7 @@ For the 2010+ 370Z's with Navi, most of the signals that the eZ Navi-delete need
 </p>
 
 **Board Parts:**
-* [2010+ eZ Navi-Delete Adapter PCB](https://www.oshpark.com) (COMING SOON)
+* [2010+ eZ Navi-Delete Adapter PCB](https://oshpark.com/shared_projects/7MTNlgnS)
 * [TE Connectivity 1318745-2](https://www.digikey.com/en/products/detail/te-connectivity-amp-connectors/1318745-2/2273502) (Qty 1)
 * [Molex 0430451221](https://www.digikey.com/en/products/detail/molex/0430451221/1635028) (Qty 1)
    * [0430451201 (alternate with plastic snap clips)](https://www.digikey.com/en/products/detail/molex/0430451201/3044581)
